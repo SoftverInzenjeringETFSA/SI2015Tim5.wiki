@@ -16,4 +16,4 @@ _**Članovi tima:**_
 ### _**Dokumenti:**_
 
 **Projektni zadatak 1:** 
-_Transkript interviewa sa naručiocem softvera:_ https://github.com/SoftverInzenjeringETFSA/SI2015Tim5/blob/master/Transkript.interviewa.s.naruciocem.pdf [raw]
+_Transkript interviewa sa naručiocem softvera:_ https://github.com/SoftverInzenjeringETFSA/SI2015Tim5/blob/master/Transkript%20interviewa%20s%20naru%C4%8Diocem%202.0.pdf [raw]
