@@ -18,4 +18,6 @@ _**Članovi tima:**_
 **Projektni zadatak 1:** 
 * [Transkript intervjua sa naručiocem](https://github.com/SoftverInzenjeringETFSA/SI2015Tim5/blob/master/Transkript%20interviewa%20s%20naru%C4%8Diocem%202.0.pdf)
 * [Ponuda](https://github.com/SoftverInzenjeringETFSA/SI2015Tim5/blob/master/Ponuda.pdf)
+
+**Projektni zadatak 2:** 
 * [SRS](https://github.com/SoftverInzenjeringETFSA/SI2015Tim5/blob/master/SRS.pdf)
