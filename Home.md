@@ -25,3 +25,5 @@ _**Članovi tima:**_
 
 **Projektni zadatak 3:**
 * [Korisnički interfejs](https://github.com/SoftverInzenjeringETFSA/SI2015Tim5/blob/master/Dokumentacija/UserInterface.pdf)
+* [Dizajn sistema]
+(https://github.com/SoftverInzenjeringETFSA/SI2015Tim5/blob/master/Dokumentacija/DDS.pdf)
