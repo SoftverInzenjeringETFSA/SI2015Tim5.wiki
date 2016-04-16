@@ -20,5 +20,5 @@ _**Članovi tima:**_
 * [Ponuda](https://github.com/SoftverInzenjeringETFSA/SI2015Tim5/blob/master/Dokumentacija/Ponuda.pdf)
 
 **Projektni zadatak 2:** 
-* [SRS](https://github.com/SoftverInzenjeringETFSA/SI2015Tim5/blob/master/Dokumentacija/SRS.pdf)
+* [SRS v1.0](https://github.com/SoftverInzenjeringETFSA/SI2015Tim5/blob/master/Dokumentacija/SRS.pdf)
 * [SRS v1.1](https://github.com/SoftverInzenjeringETFSA/SI2015Tim5/blob/master/Dokumentacija/SRS%20v1.1.pdf)
