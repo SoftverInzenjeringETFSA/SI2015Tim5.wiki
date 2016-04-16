@@ -24,4 +24,4 @@ _**Članovi tima:**_
 * [SRS v1.1](https://github.com/SoftverInzenjeringETFSA/SI2015Tim5/blob/master/Dokumentacija/SRS%20v1.1.pdf)
 
 **Projektni zadatak 3:**
-*[Korisnički interfejs](https://github.com/SoftverInzenjeringETFSA/SI2015Tim5/blob/master/Dokumentacija/UserInterface.pdf)
+* [Korisnički interfejs](https://github.com/SoftverInzenjeringETFSA/SI2015Tim5/blob/master/Dokumentacija/UserInterface.pdf)
