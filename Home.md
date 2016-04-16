@@ -21,3 +21,4 @@ _**Članovi tima:**_
 
 **Projektni zadatak 2:** 
 * [SRS](https://github.com/SoftverInzenjeringETFSA/SI2015Tim5/blob/master/SRS.pdf)
+* [SRS v1.1](https://github.com/SoftverInzenjeringETFSA/SI2015Tim5/blob/master/SRS%20v1.1.pdf)
