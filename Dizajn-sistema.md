@@ -1,1 +1,0 @@
-## [Dizajn sistema](https://github.com/SoftverInzenjeringETFSA/SI2015Tim5/blob/master/Dokumentacija/DDS.pdf)
