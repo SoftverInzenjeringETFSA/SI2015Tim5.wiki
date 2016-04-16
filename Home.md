@@ -1,7 +1,7 @@
 # Dobrodošli na SI Tim 5 wiki!
 ### _Stranica projekta  **Tima 5** iz predmeta Softver Inženjering_
 ***
-_**Tema:**_ Telefonske nardžbe - restoran
+_**Tema:**_ Telefonske narudžbe - restoran
 
 _**Članovi tima:**_
 * Husić Admira
