@@ -27,3 +27,6 @@ _**Članovi tima:**_
 * [Korisnički interfejs](https://github.com/SoftverInzenjeringETFSA/SI2015Tim5/blob/master/Dokumentacija/UserInterface.pdf)
 * [Dizajn sistema]
 (https://github.com/SoftverInzenjeringETFSA/SI2015Tim5/blob/master/Dokumentacija/DDS.pdf)
+
+**Projektni zadatak 4:**
+* [Uputstvo za postavljanje razvojnog okruženja](https://github.com/SoftverInzenjeringETFSA/SI2015Tim5/blob/master/Dokumentacija/Uputstvo%20za%20postavljanje%20razvojnog%20okru%C5%BEenja.pdf)
