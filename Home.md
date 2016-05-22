@@ -31,6 +31,6 @@ _**Članovi tima:**_
 **Projektni zadatak 4:**
 * [Uputstvo za postavljanje razvojnog okruženja](https://github.com/SoftverInzenjeringETFSA/SI2015Tim5/blob/master/Dokumentacija/Uputstvo%20za%20postavljanje%20razvojnog%20okru%C5%BEenja.pdf)
 
-**Projektni zadatak 6:**
+**Projektni zadatak 5:**
 * [Uputstvo za instalaciju](https://github.com/SoftverInzenjeringETFSA/SI2015Tim5/blob/master/Instalacija/Uputstvo%20za%20instalaciju.pdf)
 * [Instalacija](https://github.com/SoftverInzenjeringETFSA/SI2015Tim5/blob/master/Instalacija/Aplikacija.zip)
